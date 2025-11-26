@@ -46,11 +46,11 @@ export default function Education() {
   return (
     <section id="education" className="relative py-20 bg-gray-900 overflow-hidden">
       {/* Decorative image (uses the uploaded file) */}
-      <img
+      {/* <img
         src="/mnt/data/2ebf62a5-ab22-4ad3-99c4-6360775cebdb.png"
         alt="decorative pattern"
         className="pointer-events-none hidden lg:block absolute -right-20 top-4 w-96 opacity-10"
-      />
+      /> */}
 
       <div className="container mx-auto px-6">
         <h2 className="text-4xl md:text-5xl font-extrabold text-gray-100 text-center mb-12">
